@@ -1,3 +1,10 @@
+# INSTALL
+
+brew sox install
+
+
+https://qiita.com/moutend/items/50df1706db53cc07f105
+
 tempo の長さを滑らかにする
 
 `play xxx.mp3 tempo -s 0.1`
